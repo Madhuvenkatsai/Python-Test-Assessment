@@ -1,0 +1,12 @@
+Problem 2.py
+
+
+n = int(input())
+a = list(map(int, input().split()))
+k = int(input())
+s = sum(a[:k])
+m = s
+for i in range(k, n):
+s = s + a[i] - a[i-k]
+m = max(m, s)
+print(m)

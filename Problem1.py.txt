@@ -1,0 +1,17 @@
+Problem 1.py
+
+
+n = int(input())
+r = []
+for _ in range(n):
+s, e = map(int, input().split())
+r.append([s, e])
+r.sort()
+ans = []
+for s, e in r:
+if not ans or s > ans[-1][1]:
+ans.append([s, e])
+else:
+ans[-1][1] = max(ans[-1][1], e)
+for s, e in ans:
+print(s, e)
